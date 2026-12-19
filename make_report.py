@@ -84,7 +84,7 @@ t = doc.add_paragraph(); t.alignment = WD_ALIGN_PARAGRAPH.CENTER
 r = t.add_run("Assignment 04 - Complex Computing Problem\nParallel Result Processing for the Examination Branch"); r.bold = True; r.font.size = Pt(16)
 T([["Name", NAME], ["Reg#", REG + "  (d = 5; random seed = 235115)"], ["Instructor", "Dr. Umar Ishfaq"],
    ["Session", "Fall 2026"], ["Language", "Python 3.12 (multiprocessing, fork start method)"],
-   ["GitHub", "https://github.com/<your-username>/pdc-ccp-235115   (private, shared with instructor)"]], [1.4, 5.0], hdr=False)
+   ["GitHub", "https://github.com/UmarFarooq17132/pdc-ccp-235115   (private, shared with instructor)"]], [1.4, 5.0], hdr=False)
 Pp("Contents: Part 1 = D1 Design Document.  Part 2 = D3 Performance Report.  D2 (source code) is the repository/zip; D4 viva notes are in Part 3.", i=True)
 
 # =============== PART 1 : D1 ===============
